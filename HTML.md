@@ -7,3 +7,4 @@ Always have the following in your code:
 </head>
 <body>
 </body>
+'''
